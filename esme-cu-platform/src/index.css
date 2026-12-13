@@ -1,0 +1,7 @@
+/*
+ * The stylesheet the app boots with is the token layer, and nothing else. Every colour, radius,
+ * shadow, type step, motion curve and layout constant lives in src/styles/tokens.css — that file is
+ * the only place in the project a colour literal is allowed, so changing ESME's palette is one edit
+ * rather than a search for 700 hard-coded values.
+ */
+@import "./styles/tokens.css";
